@@ -6,3 +6,4 @@ our friends are
 
 * [sea sheperd france](http://www.seashepherd.fr/)
 * [animalsace](http://animalsace.org)
+* ![My Unicorn](http://eiro.github.io/logos/hackers.svg)
